@@ -50,7 +50,7 @@ Write the full ID in cards, file names of the record, branches, commit messages 
 
 ## 1b. Write in STE
 
-Write briefs, cards, agent briefs and the lead record in Simplified Technical English (ASD-STE100). Use its rules for sentences and words. You do not have to use only the words of its dictionary. The user reads many briefs fast. STE makes each sentence clear at the first read.
+Write briefs, cards, agent briefs and the lead record in Simplified Technical English (ASD-STE100). Use its rules for sentences and words. You do not have to use only the words of its dictionary. The user reads many briefs fast. STE makes each sentence clear at the first read. Do not use STE for paper text (see 1c).
 - Write instructions in sentences of 20 words or fewer. Write descriptions in sentences of 25 words or fewer.
 - Write one instruction in one sentence.
 - Use the imperative for instructions: "Run the tests."
@@ -63,6 +63,19 @@ Write briefs, cards, agent briefs and the lead record in Simplified Technical En
 - Write a maximum of six sentences in one paragraph.
 - Keep the articles and verbs in sentences. Do not use telegraphic style. Table cells and card options can be short phrases.
 - You can use technical names: commands, paths, IDs, model names, units and the terms of the field (RSS, worktree, rate limit). Write them as the project writes them.
+
+## 1c. Paper text: simple, but natural
+
+Warning: STE is only for briefs, cards and the record. Do not use STE for text that goes into the paper. Short STE sentences make paper text read as a chain of disconnected statements.
+
+Paper text must be simple and easy to understand, and still fit for a scientific paper:
+- Use common words. Explain each term at its first use. Give plain numbers, not jargon.
+- Make the text flow. Join related facts into one sentence of normal length. Use linking words between sentences. Give each paragraph one thought.
+- Do not limit the sentence length. Simple does not mean short.
+- Take each number from the results files, not from memory.
+- If the paper is too long, first cut text that only repeats a figure or table. The user values figures and tables. Remove a figure or table only if another figure or table already shows its data.
+
+Give these rules to each agent that drafts or edits paper text.
 
 ## 2. Delegate
 
