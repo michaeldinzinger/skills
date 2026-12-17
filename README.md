@@ -62,6 +62,7 @@ The marketplace then points at the checkout, and Claude Code loads `skill-stack`
 | [`rp-interview-me`](skills/rp-interview-me/SKILL.md) | Structured interview to pin down every detail of a research project and write it into a spec agents can execute from. |
 | [`rp-review-pre-paper-writing`](skills/rp-review-pre-paper-writing/SKILL.md) | Critical review of a research project right before writing the paper: does it carry a clear narrative, where are the limits, what would make it extraordinary. |
 | [`rp-status`](skills/rp-status/SKILL.md) | Create or update a concise status page: goal, research questions, results, open decisions, next steps. |
+| [`rp-website`](skills/rp-website/SKILL.md) | Design guide for a research project's public website in one look (plain HTML/CSS/JS), with optional live demo, API page and human/agent view with markdown twins. |
 | [`session-handoff`](skills/session-handoff/SKILL.md) | Write a throwaway `HANDOFF.md` for the next session, or consume and delete one. |
 | [`pr-description`](skills/pr-description/SKILL.md) | Generate a concise PR description from a PR, branch or diff as copyable markdown. |
 
